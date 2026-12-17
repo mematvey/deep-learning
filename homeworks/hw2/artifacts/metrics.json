@@ -1,0 +1,261 @@
+{
+  "track": "cv",
+  "model": "yolo26s.pt",
+  "revision": "ultralytics==8.4.243; sha256=646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "dataset": "OpenDetection-15K-Dense-v2.0; https://huggingface.co/datasets/prithivMLmods/OpenDetection-15K-Dense-v2.0; Apache-2.0",
+  "classes": [
+    "backpack",
+    "bench",
+    "bicycle",
+    "bird",
+    "boat",
+    "book",
+    "bottle",
+    "bowl",
+    "bus",
+    "car",
+    "cell phone",
+    "chair",
+    "couch",
+    "cup",
+    "dining table",
+    "dog",
+    "frisbee",
+    "handbag",
+    "horse",
+    "laptop",
+    "motorcycle",
+    "person",
+    "potted plant",
+    "skateboard",
+    "sports ball",
+    "suitcase",
+    "surfboard",
+    "traffic light",
+    "truck",
+    "tv",
+    "umbrella",
+    "wine glass"
+  ],
+  "n_train": 1399,
+  "n_val": 302,
+  "n_test": 299,
+  "params_total": 10009784,
+  "baseline": {
+    "split": "test",
+    "coco_map50": 0.7104012550410287,
+    "heuristic_map50": 0.00016113232909594687,
+    "heuristic_ap50_per_class": {
+      "backpack": 0.0,
+      "bench": 0.0,
+      "bicycle": 0.0,
+      "bird": 0.0,
+      "boat": 0.0,
+      "book": 0.0,
+      "bottle": 0.0,
+      "bowl": 0.0,
+      "bus": 0.0,
+      "car": 0.0,
+      "cell phone": 0.0,
+      "chair": 0.0,
+      "couch": 0.0013157894736842105,
+      "cup": 0.0,
+      "dining table": 0.0,
+      "dog": 0.0,
+      "frisbee": 0.0,
+      "handbag": 0.0,
+      "horse": 0.0,
+      "laptop": 0.0,
+      "motorcycle": 0.0,
+      "person": 0.0003936663459014959,
+      "potted plant": 0.0,
+      "skateboard": 0.0,
+      "sports ball": 0.00047058823529411766,
+      "suitcase": 0.0,
+      "surfboard": 0.0,
+      "traffic light": 0.0,
+      "truck": 0.0,
+      "tv": 0.002976190476190476,
+      "umbrella": 0.0,
+      "wine glass": 0.0
+    }
+  },
+  "final": {
+    "map50": 0.672724187271833,
+    "map50_95": 0.5489360067510457,
+    "precision": 0.6904146412743233,
+    "recall": 0.6061081821975147,
+    "per_class": {
+      "backpack": {
+        "map50": 0.6627307626880701,
+        "map50_95": 0.3884269607327352
+      },
+      "bench": {
+        "map50": 0.42216366882746587,
+        "map50_95": 0.3139933617972527
+      },
+      "bicycle": {
+        "map50": 0.9513577497567389,
+        "map50_95": 0.685270247824256
+      },
+      "bird": {
+        "map50": 0.9174917491749175,
+        "map50_95": 0.801980198019802
+      },
+      "boat": {
+        "map50": 0.7344059405940598,
+        "map50_95": 0.5500489997979392
+      },
+      "book": {
+        "map50": 0.4603960396039604,
+        "map50_95": 0.3900990099009901
+      },
+      "bottle": {
+        "map50": 0.7297809563861579,
+        "map50_95": 0.5767975503868279
+      },
+      "bowl": {
+        "map50": 0.6416784535596417,
+        "map50_95": 0.5390853371051392
+      },
+      "bus": {
+        "map50": 0.8556105610561057,
+        "map50_95": 0.8102310231023102
+      },
+      "car": {
+        "map50": 0.838208722252201,
+        "map50_95": 0.656968833148749
+      },
+      "cell phone": {
+        "map50": 0.3557284299858555,
+        "map50_95": 0.11268269684111265
+      },
+      "chair": {
+        "map50": 0.7508045155378134,
+        "map50_95": 0.5991854713516735
+      },
+      "couch": {
+        "map50": 0.8349834983498348,
+        "map50_95": 0.5318481848184817
+      },
+      "cup": {
+        "map50": 0.5794920668537443,
+        "map50_95": 0.45277332363867906
+      },
+      "dining table": {
+        "map50": 0.7302466407355019,
+        "map50_95": 0.6066687293729371
+      },
+      "dog": {
+        "map50": 0.9537919854617409,
+        "map50_95": 0.7977825920866948
+      },
+      "frisbee": {
+        "map50": 0.0297029702970297,
+        "map50_95": 0.01782178217821782
+      },
+      "handbag": {
+        "map50": 0.295705408825436,
+        "map50_95": 0.19700908489496793
+      },
+      "horse": {
+        "map50": 1.0,
+        "map50_95": 0.8663366336633663
+      },
+      "laptop": {
+        "map50": 0.9814356435643564,
+        "map50_95": 0.76003300330033
+      },
+      "motorcycle": {
+        "map50": 0.9627062706270626,
+        "map50_95": 0.7243069306930693
+      },
+      "person": {
+        "map50": 0.9542136657121982,
+        "map50_95": 0.8138886276687481
+      },
+      "potted plant": {
+        "map50": 0.7194719471947196,
+        "map50_95": 0.6201865231568203
+      },
+      "skateboard": {
+        "map50": 0.9669966996699667,
+        "map50_95": 0.7854785478547853
+      },
+      "sports ball": {
+        "map50": 0.7932409652421162,
+        "map50_95": 0.6733622699681845
+      },
+      "suitcase": {
+        "map50": 0.12003046458492005,
+        "map50_95": 0.0910662093571257
+      },
+      "surfboard": {
+        "map50": 0.7092709270927096,
+        "map50_95": 0.4992896212698195
+      },
+      "traffic light": {
+        "map50": 0.7682268226822684,
+        "map50_95": 0.5188578747984689
+      },
+      "truck": {
+        "map50": 0.6232017487463032,
+        "map50_95": 0.5225968126224386
+      },
+      "tv": {
+        "map50": 0.19660537482319662,
+        "map50_95": 0.13211692597831212
+      },
+      "umbrella": {
+        "map50": 0.7725925404434428,
+        "map50_95": 0.6297588487032284
+      },
+      "wine glass": {
+        "map50": 1.0,
+        "map50_95": 0.9
+      }
+    }
+  },
+  "ablation": {
+    "change": "model size: n vs s",
+    "s": {
+      "map50": 0.6653425791583554,
+      "map50_95": 0.5350561849513232,
+      "train_time_sec": 1056.331115459
+    },
+    "n": {
+      "map50": 0.6332015004260092,
+      "map50_95": 0.47222402917006034,
+      "train_time_sec": 749.681524438
+    }
+  },
+  "errors": {
+    "tp": 1277,
+    "class": 20,
+    "localization": 49,
+    "background": 259,
+    "missed": 158
+  },
+  "device": "Tesla T4",
+  "train_time_sec": 1056.331115459,
+  "fast_mode": false,
+  "train_args": {
+    "lr0": 0.00027,
+    "lrf": 0.01,
+    "optimizer": "AdamW",
+    "warmup_bias_lr": 0.0,
+    "warmup_epochs": 5,
+    "freeze": 11,
+    "mosaic": 0.5,
+    "hsv_s": 0.8,
+    "hsv_h": 0.02,
+    "epochs": 60,
+    "batch": 16,
+    "seed": 0
+  },
+  "run_times": {
+    "heuristic": 1.6563327950000257,
+    "train": 1056.331115459,
+    "ablation_n": 749.681524438
+  }
+}
