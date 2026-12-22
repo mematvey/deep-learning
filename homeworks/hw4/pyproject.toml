@@ -11,4 +11,3 @@ dependencies = [
     "pillow>=10",
     "torch>=2.2",
 ]
-
