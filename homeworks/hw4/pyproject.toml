@@ -1,0 +1,13 @@
+[project]
+name = "hw4"
+version = "0.1.0"
+description = "dl homework 4"
+authors = [
+    { name = "mematvey", email = "matvey@emelkov.ru" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "jupyterlab>=4",
+    "pillow>=10",
+    "torch>=2.2",
+]
